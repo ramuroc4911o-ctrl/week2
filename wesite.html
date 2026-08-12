@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Target common tags */
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background-color:brown
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        section {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        /* Styling the Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color:darksalmon;
+            color: white;
+        }
+
+      
+
+        /* Styling form and list elements */
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        code {
+            background-color:brown
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+    </style>
+    <header>
+        <h1>RESUME</h1>
+        <nav>
+            <a href="#Educational Qualifications" style="color: #0d7985; margin-right: 15px;">Education Qualifications</a>
+            <a href="#Projects" style="color: #15758d; margin-right: 15px;">Projects</a>
+            <a href="#Skills" style="color: #11715f; margin-right: 15px;">Skills</a>
+            <a href="#Enquiry Form" style="color: rgb(87, 255, 249);">Enquiry Form</a>
+        </nav>
+    </header>
+    </head>
+    <body bgcolor="lightblue">
+       <main>
+        <selection id="Educational Qualifications">
+          <h1>1.Educational Qualifications</h1>
+          <p>My educational qualifications are as below.</p>
+          <table border="2" color ="red">
+            <caption>Educational Qualifications</caption>
+            <thead>
+              <tr>
+                <th>Degree</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Percentage</th>
+              </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B tech in computer science</td>
+                    <td>KL University</td>
+                    <td>2026</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>Intermediate</td>
+                    <td>tirumala junior college</td>
+                    <td>2023</td>
+                    <td>9.0</td>
+                </tr>
+                <tr>
+                    <td>SSC</td>
+                    <td>Sri Lakshman</td>
+                    <td>2023</td>
+                    <td>7.5</td>
+                </tr>
+            </tbody>
+          </table>
+          <section id="projects">
+            <h2>Projects</h2>
+            <ol>
+            <li>Student Management System</li>
+            <li>Online Quiz Application</li>
+            <li>Portfolio Website</li>
+            </ol>
+          </section>
+          <section id="skills">
+            <h1>3.My Skills</h1>
+            <p>My skills are as below.</p>
+            <ul>
+                <li>data structures</li>
+                <li>C programming</li>
+                <li>Python programming</li>
+            </ul>
+            </section>
+            <section id="student-enquiry">
+                <h1>4.Enquiry Form</h1>
+    <h2>Student Enquiry Form</h2>
+
+    <form action="#" method="POST">
+
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name"
+               style="display:block; width:100%; margin-bottom:15px;">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email address"
+               style="display:block; width:100%; margin-bottom:15px;">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5"
+                  placeholder="Type your enquiry here..."
+                  style="display:block; width:100%; margin-bottom:15px;"></textarea>
+
+        <button type="submit"
+                style="display:block; width:100%; background:#007bff; color:white; border:none; padding:12px; border-radius:4px;">
+            Send Enquiry
+        </button>
+
+    </form>
+</section>
+       </main>
+         
+    </html>
